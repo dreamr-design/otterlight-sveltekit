@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Pricing and membership | Otterlight Dental Studio","description":"Clear dental prices from Otterlight in Burlington, Vermont. Membership plans for patients without insurance, a full price list, and answers to common questions."});
